@@ -1,5 +1,7 @@
 # facility-hygiene-loop
 
+> **Status:** Experimental — spec-first, pre-hardware. Schema is the contract; no hardware affiliated.
+
 Scheduled-hygiene control loop: define a target hygiene state, detect deviation, run a reset policy, repeat.
 
 Humans add entropy.
