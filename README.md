@@ -1,11 +1,13 @@
-# toilet-entropy-reset
+# facility-hygiene-loop
 
-Toilet cleaning is a control loop.
+Scheduled-hygiene control loop: define a target hygiene state, detect deviation, run a reset policy, repeat.
 
 Humans add entropy.
-The machine detects deviation from a target hygiene state.
-The machine runs a reset policy.
-Repeat forever.
+The loop detects deviation from the target state.
+The loop runs a reset policy.
+Repeat on schedule.
+
+*(Origin story below: this pattern started as XDG home-directory enforcement and generalized to physical spaces. First wedge: washroom facilities — small surface count, measurable deviations, daily repetition.)*
 
 ---
 
@@ -59,11 +61,11 @@ A home directory is just a collection of state. Files in wrong places = clutter.
 
 Humans increase entropy by living. Machines can run cron-like jobs to project the home back onto a low-entropy target manifold.
 
-### Act 4: Why Toilets First?
+### Act 4: Why Washrooms First?
 
-Because toilets are the **perfect first wedge**:
+Because washrooms are the **perfect first wedge**:
 
-| Property | Toilets | General Tidying |
+| Property | Washrooms | General Tidying |
 |----------|---------|----------------|
 | Surfaces | 5-6 | 50+ |
 | Object classes | 10 | 200+ |
@@ -73,13 +75,13 @@ Because toilets are the **perfect first wedge**:
 | Repetition | Daily | Variable |
 | Ambiguity | Low (clean = clean) | High ("tidy" varies by culture) |
 
-A toilet reset loop is a much better first milestone than "general humanoid maid."
+A washroom reset loop is a much better first milestone than "general humanoid maid."
 
 ---
 
 ## Core Concept
 
-A toilet is considered **pristine** when:
+A washroom is considered **pristine** when:
 
 - Bowl interior within stain threshold
 - Seat dry
@@ -108,7 +110,7 @@ The loop:
 ## Repo Structure
 
 ```
-toilet-entropy-reset/
+facility-hygiene-loop/
   README.md                    # This file
   LICENSE                      # MIT
   spec/
